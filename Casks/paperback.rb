@@ -1,6 +1,6 @@
 cask "paperback" do
-  version "0.11.2"
-  sha256 "413a5f5baa5272a30cd501c8a5535c6293cd841561af4ac93c10d68e5181426c"
+  version "0.11.4"
+  sha256 "ec93a8437d1c42bd961ecfc05fd8f06fc9e0018a9dd3ccc24d3eb4077dfc32df"
 
   url "https://github.com/legalcodes/paperback-releases/releases/download/v#{version}/Paperback_#{version}_aarch64.dmg"
   name "Paperback"
